@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-28T17:19:26Z",
+ "updated_at": "2026-11-28T23:16:06Z",
  "keys": {
   "offers": [
    {
@@ -9,42 +9,42 @@
     "url": "https://plati.market/itm/4266181",
     "source": "Digiseller",
     "venue": "Steam",
-    "profit": 0.11,
-    "pct": 6.8
+    "profit": 0.14,
+    "pct": 8.6
    }
   ],
-  "sell_price": 2.03,
+  "sell_price": 2.07,
   "venue": "Steam",
-  "net_sell": 1.73,
+  "net_sell": 1.76,
   "status": "ok"
  },
  "skins": [
   {
    "skin": "AK-47 | Redline (Field-Tested)",
-   "sell_price": 27.07,
+   "sell_price": 27.06,
    "venue": "Steam",
-   "net_sell": 23.01,
+   "net_sell": 23.0,
    "status": "дешёвого лота на площадках нет"
   },
   {
    "skin": "AWP | Asiimov (Field-Tested)",
-   "sell_price": 99.52,
+   "sell_price": 97.31,
    "venue": "Steam",
-   "net_sell": 84.59,
+   "net_sell": 82.71,
    "status": "дешёвого лота на площадках нет"
   },
   {
    "skin": "AK-47 | Slate (Field-Tested)",
-   "sell_price": 4.17,
+   "sell_price": 4.26,
    "venue": "Steam",
-   "net_sell": 3.54,
+   "net_sell": 3.62,
    "status": "дешёвого лота на площадках нет"
   },
   {
    "skin": "AWP | Neo-Noir (Field-Tested)",
-   "sell_price": 37.88,
+   "sell_price": 39.51,
    "venue": "Steam",
-   "net_sell": 32.2,
+   "net_sell": 33.58,
    "status": "дешёвого лота на площадках нет"
   },
   {
@@ -56,10 +56,7 @@
   },
   {
    "skin": "Desert Eagle | Blaze (Factory New)",
-   "sell_price": 598.17,
-   "venue": "Steam",
-   "net_sell": 508.44,
-   "status": "дешёвого лота на площадках нет"
+   "status": "нет цены продажи"
   },
   {
    "skin": "Glock-18 | Fade (Factory New)",
@@ -70,9 +67,9 @@
   },
   {
    "skin": "USP-S | Kill Confirmed (Field-Tested)",
-   "sell_price": 65.78,
+   "sell_price": 64.68,
    "venue": "Steam",
-   "net_sell": 55.91,
+   "net_sell": 54.98,
    "status": "дешёвого лота на площадках нет"
   }
  ]
