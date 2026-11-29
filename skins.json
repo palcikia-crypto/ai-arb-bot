@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T05:12:39Z",
+ "updated_at": "2026-11-29T14:56:00Z",
  "keys": {
   "offers": [
    {
@@ -9,49 +9,49 @@
     "url": "https://plati.market/itm/4266181",
     "source": "Digiseller",
     "venue": "Steam",
-    "profit": 0.1,
-    "pct": 6.2
+    "profit": 0.11,
+    "pct": 6.8
    }
   ],
-  "sell_price": 2.02,
+  "sell_price": 2.03,
   "venue": "Steam",
-  "net_sell": 1.72,
+  "net_sell": 1.73,
   "status": "ok"
  },
  "skins": [
   {
    "skin": "AK-47 | Redline (Field-Tested)",
-   "sell_price": 27.8,
+   "sell_price": 26.22,
    "venue": "Steam",
-   "net_sell": 23.63,
+   "net_sell": 22.29,
    "status": "дешёвого лота на площадках нет"
   },
   {
    "skin": "AWP | Asiimov (Field-Tested)",
-   "sell_price": 95.19,
+   "sell_price": 97.31,
    "venue": "Steam",
-   "net_sell": 80.91,
+   "net_sell": 82.71,
    "status": "дешёвого лота на площадках нет"
   },
   {
    "skin": "AK-47 | Slate (Field-Tested)",
-   "sell_price": 4.21,
+   "sell_price": 4.38,
    "venue": "Steam",
-   "net_sell": 3.58,
+   "net_sell": 3.72,
    "status": "дешёвого лота на площадках нет"
   },
   {
    "skin": "AWP | Neo-Noir (Field-Tested)",
-   "sell_price": 41.64,
+   "sell_price": 39.16,
    "venue": "Steam",
-   "net_sell": 35.39,
+   "net_sell": 33.29,
    "status": "дешёвого лота на площадках нет"
   },
   {
    "skin": "M4A1-S | Hyper Beast (Field-Tested)",
-   "sell_price": 124.28,
+   "sell_price": 114.89,
    "venue": "Steam",
-   "net_sell": 105.64,
+   "net_sell": 97.66,
    "status": "дешёвого лота на площадках нет"
   },
   {
@@ -70,9 +70,9 @@
   },
   {
    "skin": "USP-S | Kill Confirmed (Field-Tested)",
-   "sell_price": 64.68,
+   "sell_price": 64.56,
    "venue": "Steam",
-   "net_sell": 54.98,
+   "net_sell": 54.88,
    "status": "дешёвого лота на площадках нет"
   }
  ]
