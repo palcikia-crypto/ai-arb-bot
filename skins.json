@@ -1,79 +1,41 @@
 {
- "updated_at": "2026-12-05T02:13:05Z",
+ "updated_at": "2026-12-05T11:29:01Z",
  "keys": {
-  "offers": [
-   {
-    "name": "Mann Co. Supply Crate Key - TF2 Ключи",
-    "price": 1.62,
-    "seller": "mr.chu",
-    "url": "https://plati.market/itm/4266181",
-    "source": "Digiseller",
-    "venue": "Steam",
-    "profit": 0.17,
-    "pct": 10.5
-   }
-  ],
-  "sell_price": 2.11,
-  "venue": "Steam",
-  "net_sell": 1.79,
-  "status": "ok"
+  "offers": [],
+  "status": "нет цены продажи (Steam и Skinport молчат)"
  },
  "skins": [
   {
    "skin": "AK-47 | Redline (Field-Tested)",
-   "sell_price": 26.35,
-   "venue": "Steam",
-   "net_sell": 22.4,
-   "status": "дешёвого лота на площадках нет"
+   "status": "нет цены продажи"
   },
   {
    "skin": "AWP | Asiimov (Field-Tested)",
-   "sell_price": 100.6,
-   "venue": "Steam",
-   "net_sell": 85.51,
-   "status": "дешёвого лота на площадках нет"
+   "status": "нет цены продажи"
   },
   {
    "skin": "AK-47 | Slate (Field-Tested)",
-   "sell_price": 4.41,
-   "venue": "Steam",
-   "net_sell": 3.75,
-   "status": "дешёвого лота на площадках нет"
+   "status": "нет цены продажи"
   },
   {
    "skin": "AWP | Neo-Noir (Field-Tested)",
-   "sell_price": 39.64,
-   "venue": "Steam",
-   "net_sell": 33.69,
-   "status": "дешёвого лота на площадках нет"
+   "status": "нет цены продажи"
   },
   {
    "skin": "M4A1-S | Hyper Beast (Field-Tested)",
-   "sell_price": 98.63,
-   "venue": "Steam",
-   "net_sell": 83.84,
-   "status": "дешёвого лота на площадках нет"
+   "status": "нет цены продажи"
   },
   {
    "skin": "Desert Eagle | Blaze (Factory New)",
-   "sell_price": 578.31,
-   "venue": "Steam",
-   "net_sell": 491.56,
-   "status": "дешёвого лота на площадках нет"
+   "status": "нет цены продажи"
   },
   {
    "skin": "Glock-18 | Fade (Factory New)",
-   "sell_price": 1654.81,
-   "venue": "Steam",
-   "net_sell": 1406.59,
-   "status": "дешёвого лота на площадках нет"
+   "status": "нет цены продажи"
   },
   {
    "skin": "USP-S | Kill Confirmed (Field-Tested)",
-   "sell_price": 65.81,
-   "venue": "Steam",
-   "net_sell": 55.94,
-   "status": "дешёвого лота на площадках нет"
+   "status": "нет цены продажи"
   }
  ]
 }
