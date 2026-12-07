@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T18:28:37Z",
+ "updated_at": "2026-12-07T00:53:34Z",
  "keys": {
   "offers": [
    {
@@ -21,44 +21,44 @@
  "skins": [
   {
    "skin": "AK-47 | Redline (Field-Tested)",
-   "sell_price": 26.53,
+   "sell_price": 26.52,
    "venue": "Steam",
-   "net_sell": 22.55,
+   "net_sell": 22.54,
    "status": "дешёвого лота на площадках нет"
   },
   {
    "skin": "AWP | Asiimov (Field-Tested)",
-   "sell_price": 111.01,
+   "sell_price": 111.03,
    "venue": "Steam",
-   "net_sell": 94.36,
+   "net_sell": 94.38,
    "status": "дешёвого лота на площадках нет"
   },
   {
    "skin": "AK-47 | Slate (Field-Tested)",
-   "sell_price": 4.33,
+   "sell_price": 4.44,
    "venue": "Steam",
-   "net_sell": 3.68,
+   "net_sell": 3.77,
    "status": "дешёвого лота на площадках нет"
   },
   {
    "skin": "AWP | Neo-Noir (Field-Tested)",
-   "sell_price": 37.0,
+   "sell_price": 41.26,
    "venue": "Steam",
-   "net_sell": 31.45,
+   "net_sell": 35.07,
    "status": "дешёвого лота на площадках нет"
   },
   {
    "skin": "M4A1-S | Hyper Beast (Field-Tested)",
-   "sell_price": 100.0,
+   "sell_price": 116.77,
    "venue": "Steam",
-   "net_sell": 85.0,
+   "net_sell": 99.25,
    "status": "дешёвого лота на площадках нет"
   },
   {
    "skin": "Desert Eagle | Blaze (Factory New)",
-   "sell_price": 615.54,
+   "sell_price": 594.87,
    "venue": "Steam",
-   "net_sell": 523.21,
+   "net_sell": 505.64,
    "status": "дешёвого лота на площадках нет"
   },
   {
@@ -70,9 +70,9 @@
   },
   {
    "skin": "USP-S | Kill Confirmed (Field-Tested)",
-   "sell_price": 62.67,
+   "sell_price": 70.0,
    "venue": "Steam",
-   "net_sell": 53.27,
+   "net_sell": 59.5,
    "status": "дешёвого лота на площадках нет"
   }
  ]
