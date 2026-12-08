@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T23:31:41Z",
+ "updated_at": "2026-12-08T09:32:40Z",
  "keys": {
   "offers": [
    {
@@ -21,9 +21,9 @@
  "skins": [
   {
    "skin": "AK-47 | Redline (Field-Tested)",
-   "sell_price": 27.0,
+   "sell_price": 27.05,
    "venue": "Steam",
-   "net_sell": 22.95,
+   "net_sell": 22.99,
    "status": "дешёвого лота на площадках нет"
   },
   {
@@ -35,23 +35,23 @@
   },
   {
    "skin": "AK-47 | Slate (Field-Tested)",
-   "sell_price": 4.26,
+   "sell_price": 4.33,
    "venue": "Steam",
-   "net_sell": 3.62,
+   "net_sell": 3.68,
    "status": "дешёвого лота на площадках нет"
   },
   {
    "skin": "AWP | Neo-Noir (Field-Tested)",
-   "sell_price": 41.05,
+   "sell_price": 40.77,
    "venue": "Steam",
-   "net_sell": 34.89,
+   "net_sell": 34.65,
    "status": "дешёвого лота на площадках нет"
   },
   {
    "skin": "M4A1-S | Hyper Beast (Field-Tested)",
-   "sell_price": 109.96,
+   "sell_price": 112.96,
    "venue": "Steam",
-   "net_sell": 93.47,
+   "net_sell": 96.02,
    "status": "дешёвого лота на площадках нет"
   },
   {
@@ -70,9 +70,9 @@
   },
   {
    "skin": "USP-S | Kill Confirmed (Field-Tested)",
-   "sell_price": 68.68,
+   "sell_price": 64.0,
    "venue": "Steam",
-   "net_sell": 58.38,
+   "net_sell": 54.4,
    "status": "дешёвого лота на площадках нет"
   }
  ]
