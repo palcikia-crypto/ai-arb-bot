@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T06:21:30Z",
+ "updated_at": "2026-12-09T21:59:04Z",
  "keys": {
   "offers": [
    {
@@ -9,56 +9,56 @@
     "url": "https://plati.market/itm/4266181",
     "source": "Digiseller",
     "venue": "Steam",
-    "profit": 0.23,
-    "pct": 14.2
+    "profit": 0.21,
+    "pct": 13.0
    }
   ],
-  "sell_price": 2.18,
+  "sell_price": 2.15,
   "venue": "Steam",
-  "net_sell": 1.85,
+  "net_sell": 1.83,
   "status": "ok"
  },
  "skins": [
   {
    "skin": "AK-47 | Redline (Field-Tested)",
-   "sell_price": 27.92,
+   "sell_price": 26.61,
    "venue": "Steam",
-   "net_sell": 23.73,
+   "net_sell": 22.62,
    "status": "дешёвого лота на площадках нет"
   },
   {
    "skin": "AWP | Asiimov (Field-Tested)",
-   "sell_price": 107.56,
+   "sell_price": 107.52,
    "venue": "Steam",
-   "net_sell": 91.43,
+   "net_sell": 91.39,
    "status": "дешёвого лота на площадках нет"
   },
   {
    "skin": "AK-47 | Slate (Field-Tested)",
-   "sell_price": 4.25,
+   "sell_price": 4.39,
    "venue": "Steam",
-   "net_sell": 3.61,
+   "net_sell": 3.73,
    "status": "дешёвого лота на площадках нет"
   },
   {
    "skin": "AWP | Neo-Noir (Field-Tested)",
-   "sell_price": 41.02,
+   "sell_price": 42.12,
    "venue": "Steam",
-   "net_sell": 34.87,
+   "net_sell": 35.8,
    "status": "дешёвого лота на площадках нет"
   },
   {
    "skin": "M4A1-S | Hyper Beast (Field-Tested)",
-   "sell_price": 110.77,
+   "sell_price": 114.03,
    "venue": "Steam",
-   "net_sell": 94.15,
+   "net_sell": 96.93,
    "status": "дешёвого лота на площадках нет"
   },
   {
    "skin": "Desert Eagle | Blaze (Factory New)",
-   "sell_price": 629.35,
+   "sell_price": 600.0,
    "venue": "Steam",
-   "net_sell": 534.95,
+   "net_sell": 510.0,
    "status": "дешёвого лота на площадках нет"
   },
   {
@@ -70,9 +70,9 @@
   },
   {
    "skin": "USP-S | Kill Confirmed (Field-Tested)",
-   "sell_price": 68.0,
+   "sell_price": 70.64,
    "venue": "Steam",
-   "net_sell": 57.8,
+   "net_sell": 60.04,
    "status": "дешёвого лота на площадках нет"
   }
  ]
