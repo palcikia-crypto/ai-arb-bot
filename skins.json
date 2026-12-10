@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T21:59:04Z",
+ "updated_at": "2026-12-10T10:15:17Z",
  "keys": {
   "offers": [
    {
@@ -9,49 +9,49 @@
     "url": "https://plati.market/itm/4266181",
     "source": "Digiseller",
     "venue": "Steam",
-    "profit": 0.21,
-    "pct": 13.0
+    "profit": 0.22,
+    "pct": 13.6
    }
   ],
-  "sell_price": 2.15,
+  "sell_price": 2.16,
   "venue": "Steam",
-  "net_sell": 1.83,
+  "net_sell": 1.84,
   "status": "ok"
  },
  "skins": [
   {
    "skin": "AK-47 | Redline (Field-Tested)",
-   "sell_price": 26.61,
+   "sell_price": 27.8,
    "venue": "Steam",
-   "net_sell": 22.62,
+   "net_sell": 23.63,
    "status": "дешёвого лота на площадках нет"
   },
   {
    "skin": "AWP | Asiimov (Field-Tested)",
-   "sell_price": 107.52,
+   "sell_price": 107.83,
    "venue": "Steam",
-   "net_sell": 91.39,
+   "net_sell": 91.66,
    "status": "дешёвого лота на площадках нет"
   },
   {
    "skin": "AK-47 | Slate (Field-Tested)",
-   "sell_price": 4.39,
+   "sell_price": 4.62,
    "venue": "Steam",
-   "net_sell": 3.73,
+   "net_sell": 3.93,
    "status": "дешёвого лота на площадках нет"
   },
   {
    "skin": "AWP | Neo-Noir (Field-Tested)",
-   "sell_price": 42.12,
+   "sell_price": 43.03,
    "venue": "Steam",
-   "net_sell": 35.8,
+   "net_sell": 36.58,
    "status": "дешёвого лота на площадках нет"
   },
   {
    "skin": "M4A1-S | Hyper Beast (Field-Tested)",
-   "sell_price": 114.03,
+   "sell_price": 111.98,
    "venue": "Steam",
-   "net_sell": 96.93,
+   "net_sell": 95.18,
    "status": "дешёвого лота на площадках нет"
   },
   {
@@ -59,20 +59,29 @@
    "sell_price": 600.0,
    "venue": "Steam",
    "net_sell": 510.0,
-   "status": "дешёвого лота на площадках нет"
+   "status": "ok",
+   "buy": {
+    "name": "StatTrak™ Desert Eagle | Oxide Blaze (Оксидное пламя) — Прямо с завода",
+    "price": 2.85,
+    "seller": "Cupkey",
+    "url": "https://plati.market/itm/6505617"
+   },
+   "source": "plati.market",
+   "profit": 507.15,
+   "pct": 17794.7
   },
   {
    "skin": "Glock-18 | Fade (Factory New)",
-   "sell_price": 1628.98,
+   "sell_price": 1631.97,
    "venue": "Steam",
-   "net_sell": 1384.63,
+   "net_sell": 1387.17,
    "status": "дешёвого лота на площадках нет"
   },
   {
    "skin": "USP-S | Kill Confirmed (Field-Tested)",
-   "sell_price": 70.64,
+   "sell_price": 70.0,
    "venue": "Steam",
-   "net_sell": 60.04,
+   "net_sell": 59.5,
    "status": "дешёвого лота на площадках нет"
   }
  ]
