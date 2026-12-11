@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T10:15:17Z",
+ "updated_at": "2026-12-11T04:05:15Z",
  "keys": {
   "offers": [
    {
@@ -9,49 +9,49 @@
     "url": "https://plati.market/itm/4266181",
     "source": "Digiseller",
     "venue": "Steam",
-    "profit": 0.22,
-    "pct": 13.6
+    "profit": 0.2,
+    "pct": 12.3
    }
   ],
-  "sell_price": 2.16,
+  "sell_price": 2.14,
   "venue": "Steam",
-  "net_sell": 1.84,
+  "net_sell": 1.82,
   "status": "ok"
  },
  "skins": [
   {
    "skin": "AK-47 | Redline (Field-Tested)",
-   "sell_price": 27.8,
+   "sell_price": 27.72,
    "venue": "Steam",
-   "net_sell": 23.63,
+   "net_sell": 23.56,
    "status": "дешёвого лота на площадках нет"
   },
   {
    "skin": "AWP | Asiimov (Field-Tested)",
-   "sell_price": 107.83,
+   "sell_price": 110.76,
    "venue": "Steam",
-   "net_sell": 91.66,
+   "net_sell": 94.15,
    "status": "дешёвого лота на площадках нет"
   },
   {
    "skin": "AK-47 | Slate (Field-Tested)",
-   "sell_price": 4.62,
+   "sell_price": 4.34,
    "venue": "Steam",
-   "net_sell": 3.93,
+   "net_sell": 3.69,
    "status": "дешёвого лота на площадках нет"
   },
   {
    "skin": "AWP | Neo-Noir (Field-Tested)",
-   "sell_price": 43.03,
+   "sell_price": 42.97,
    "venue": "Steam",
-   "net_sell": 36.58,
+   "net_sell": 36.52,
    "status": "дешёвого лота на площадках нет"
   },
   {
    "skin": "M4A1-S | Hyper Beast (Field-Tested)",
-   "sell_price": 111.98,
+   "sell_price": 108.99,
    "venue": "Steam",
-   "net_sell": 95.18,
+   "net_sell": 92.64,
    "status": "дешёвого лота на площадках нет"
   },
   {
@@ -72,16 +72,16 @@
   },
   {
    "skin": "Glock-18 | Fade (Factory New)",
-   "sell_price": 1631.97,
+   "sell_price": 1516.97,
    "venue": "Steam",
-   "net_sell": 1387.17,
+   "net_sell": 1289.42,
    "status": "дешёвого лота на площадках нет"
   },
   {
    "skin": "USP-S | Kill Confirmed (Field-Tested)",
-   "sell_price": 70.0,
+   "sell_price": 69.5,
    "venue": "Steam",
-   "net_sell": 59.5,
+   "net_sell": 59.07,
    "status": "дешёвого лота на площадках нет"
   }
  ]
