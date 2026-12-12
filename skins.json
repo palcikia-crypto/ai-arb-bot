@@ -1,41 +1,88 @@
 {
- "updated_at": "2026-12-11T21:40:23Z",
+ "updated_at": "2026-12-12T11:41:03Z",
  "keys": {
-  "offers": [],
-  "status": "нет цены продажи (Steam и Skinport молчат)"
+  "offers": [
+   {
+    "name": "Mann Co. Supply Crate Key - TF2 Ключи",
+    "price": 1.62,
+    "seller": "mr.chu",
+    "url": "https://plati.market/itm/4266181",
+    "source": "Digiseller",
+    "venue": "Steam",
+    "profit": 0.21,
+    "pct": 13.0
+   }
+  ],
+  "sell_price": 2.15,
+  "venue": "Steam",
+  "net_sell": 1.83,
+  "status": "ok"
  },
  "skins": [
   {
    "skin": "AK-47 | Redline (Field-Tested)",
-   "status": "нет цены продажи"
+   "sell_price": 28.0,
+   "venue": "Steam",
+   "net_sell": 23.8,
+   "status": "дешёвого лота на площадках нет"
   },
   {
    "skin": "AWP | Asiimov (Field-Tested)",
-   "status": "нет цены продажи"
+   "sell_price": 108.23,
+   "venue": "Steam",
+   "net_sell": 92.0,
+   "status": "дешёвого лота на площадках нет"
   },
   {
    "skin": "AK-47 | Slate (Field-Tested)",
-   "status": "нет цены продажи"
+   "sell_price": 4.57,
+   "venue": "Steam",
+   "net_sell": 3.88,
+   "status": "дешёвого лота на площадках нет"
   },
   {
    "skin": "AWP | Neo-Noir (Field-Tested)",
-   "status": "нет цены продажи"
+   "sell_price": 40.66,
+   "venue": "Steam",
+   "net_sell": 34.56,
+   "status": "дешёвого лота на площадках нет"
   },
   {
    "skin": "M4A1-S | Hyper Beast (Field-Tested)",
-   "status": "нет цены продажи"
+   "sell_price": 112.7,
+   "venue": "Steam",
+   "net_sell": 95.8,
+   "status": "дешёвого лота на площадках нет"
   },
   {
    "skin": "Desert Eagle | Blaze (Factory New)",
-   "status": "нет цены продажи"
+   "sell_price": 600.0,
+   "venue": "Steam",
+   "net_sell": 510.0,
+   "status": "ok",
+   "buy": {
+    "name": "StatTrak™ Desert Eagle | Oxide Blaze (Оксидное пламя) — Прямо с завода",
+    "price": 2.85,
+    "seller": "Cupkey",
+    "url": "https://plati.market/itm/6505617"
+   },
+   "source": "plati.market",
+   "profit": 507.15,
+   "pct": 17794.7
   },
   {
    "skin": "Glock-18 | Fade (Factory New)",
-   "status": "нет цены продажи"
+   "sell_price": 1516.97,
+   "venue": "Steam",
+   "net_sell": 1289.42,
+   "status": "дешёвого лота на площадках нет"
   },
   {
    "skin": "USP-S | Kill Confirmed (Field-Tested)",
-   "status": "нет цены продажи"
+   "sell_price": 69.61,
+   "venue": "Steam",
+   "net_sell": 59.17,
+   "status": "дешёвого лота на площадках нет"
   }
  ]
 }
