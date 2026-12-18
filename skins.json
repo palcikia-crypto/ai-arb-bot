@@ -1,11 +1,11 @@
 {
- "updated_at": "2026-12-18T13:39:35Z",
+ "updated_at": "2026-12-18T18:35:33Z",
  "keys": {
   "offers": [],
-  "sell_price": 2.07,
+  "sell_price": 2.04,
   "venue": "Steam",
-  "net_sell": 1.76,
-  "status": "дешёвого ключа на площадках нет (нужно дешевле $1.76)"
+  "net_sell": 1.73,
+  "status": "дешёвого ключа на площадках нет (нужно дешевле $1.73)"
  },
  "skins": [
   {
@@ -17,47 +17,47 @@
   },
   {
    "skin": "AWP | Asiimov (Field-Tested)",
-   "sell_price": 113.86,
+   "sell_price": 113.42,
    "venue": "Steam",
-   "net_sell": 96.78,
+   "net_sell": 96.41,
    "status": "дешёвого лота на площадках нет"
   },
   {
    "skin": "AK-47 | Slate (Field-Tested)",
-   "sell_price": 4.41,
+   "sell_price": 4.46,
    "venue": "Steam",
-   "net_sell": 3.75,
+   "net_sell": 3.79,
    "status": "дешёвого лота на площадках нет"
   },
   {
    "skin": "AWP | Neo-Noir (Field-Tested)",
-   "sell_price": 40.63,
+   "sell_price": 39.99,
    "venue": "Steam",
-   "net_sell": 34.54,
+   "net_sell": 33.99,
    "status": "дешёвого лота на площадках нет"
   },
   {
    "skin": "M4A1-S | Hyper Beast (Field-Tested)",
-   "sell_price": 116.93,
+   "sell_price": 108.37,
    "venue": "Steam",
-   "net_sell": 99.39,
+   "net_sell": 92.11,
    "status": "дешёвого лота на площадках нет"
   },
   {
    "skin": "Desert Eagle | Blaze (Factory New)",
-   "sell_price": 628.97,
+   "sell_price": 639.31,
    "venue": "Steam",
-   "net_sell": 534.62,
+   "net_sell": 543.41,
    "status": "ok",
    "buy": {
     "name": "Desert Eagle | Oxide Blaze (Оксидное пламя) — Прямо с завода · скин CS",
-    "price": 1.67,
+    "price": 1.55,
     "seller": "Cupkey",
     "url": "https://plati.market/itm/6517114"
    },
    "source": "plati.market",
-   "profit": 532.95,
-   "pct": 31913.2
+   "profit": 541.86,
+   "pct": 34958.7
   },
   {
    "skin": "Glock-18 | Fade (Factory New)",
@@ -68,9 +68,9 @@
   },
   {
    "skin": "USP-S | Kill Confirmed (Field-Tested)",
-   "sell_price": 74.84,
+   "sell_price": 72.81,
    "venue": "Steam",
-   "net_sell": 63.61,
+   "net_sell": 61.89,
    "status": "дешёвого лота на площадках нет"
   }
  ]
