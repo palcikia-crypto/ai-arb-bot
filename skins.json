@@ -1,46 +1,46 @@
 {
- "updated_at": "2026-12-18T00:07:50Z",
+ "updated_at": "2026-12-18T06:08:41Z",
  "keys": {
   "offers": [],
-  "sell_price": 2.11,
+  "sell_price": 2.1,
   "venue": "Steam",
-  "net_sell": 1.79,
-  "status": "дешёвого ключа на площадках нет (нужно дешевле $1.79)"
+  "net_sell": 1.78,
+  "status": "дешёвого ключа на площадках нет (нужно дешевле $1.78)"
  },
  "skins": [
   {
    "skin": "AK-47 | Redline (Field-Tested)",
-   "sell_price": 29.94,
+   "sell_price": 28.31,
    "venue": "Steam",
-   "net_sell": 25.45,
+   "net_sell": 24.06,
    "status": "дешёвого лота на площадках нет"
   },
   {
    "skin": "AWP | Asiimov (Field-Tested)",
-   "sell_price": 117.45,
+   "sell_price": 114.35,
    "venue": "Steam",
-   "net_sell": 99.83,
+   "net_sell": 97.2,
    "status": "дешёвого лота на площадках нет"
   },
   {
    "skin": "AK-47 | Slate (Field-Tested)",
-   "sell_price": 4.43,
+   "sell_price": 4.39,
    "venue": "Steam",
-   "net_sell": 3.77,
+   "net_sell": 3.73,
    "status": "дешёвого лота на площадках нет"
   },
   {
    "skin": "AWP | Neo-Noir (Field-Tested)",
-   "sell_price": 39.0,
+   "sell_price": 42.98,
    "venue": "Steam",
-   "net_sell": 33.15,
+   "net_sell": 36.53,
    "status": "дешёвого лота на площадках нет"
   },
   {
    "skin": "M4A1-S | Hyper Beast (Field-Tested)",
-   "sell_price": 115.72,
+   "sell_price": 120.0,
    "venue": "Steam",
-   "net_sell": 98.36,
+   "net_sell": 102.0,
    "status": "дешёвого лота на площадках нет"
   },
   {
@@ -51,13 +51,13 @@
    "status": "ok",
    "buy": {
     "name": "Desert Eagle | Oxide Blaze (Оксидное пламя) — Прямо с завода · скин CS",
-    "price": 1.37,
+    "price": 1.39,
     "seller": "Cupkey",
     "url": "https://plati.market/itm/6517114"
    },
    "source": "plati.market",
-   "profit": 533.25,
-   "pct": 38923.4
+   "profit": 533.23,
+   "pct": 38361.9
   },
   {
    "skin": "Glock-18 | Fade (Factory New)",
