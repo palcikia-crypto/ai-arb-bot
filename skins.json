@@ -1,41 +1,77 @@
 {
- "updated_at": "2026-12-18T22:36:31Z",
+ "updated_at": "2026-12-19T01:53:29Z",
  "keys": {
   "offers": [],
-  "status": "нет цены продажи (Steam и Skinport молчат)"
+  "sell_price": 2.09,
+  "venue": "Steam",
+  "net_sell": 1.78,
+  "status": "дешёвого ключа на площадках нет (нужно дешевле $1.78)"
  },
  "skins": [
   {
    "skin": "AK-47 | Redline (Field-Tested)",
-   "status": "нет цены продажи"
+   "sell_price": 29.78,
+   "venue": "Steam",
+   "net_sell": 25.31,
+   "status": "дешёвого лота на площадках нет"
   },
   {
    "skin": "AWP | Asiimov (Field-Tested)",
-   "status": "нет цены продажи"
+   "sell_price": 113.41,
+   "venue": "Steam",
+   "net_sell": 96.4,
+   "status": "дешёвого лота на площадках нет"
   },
   {
    "skin": "AK-47 | Slate (Field-Tested)",
-   "status": "нет цены продажи"
+   "sell_price": 4.69,
+   "venue": "Steam",
+   "net_sell": 3.99,
+   "status": "дешёвого лота на площадках нет"
   },
   {
    "skin": "AWP | Neo-Noir (Field-Tested)",
-   "status": "нет цены продажи"
+   "sell_price": 40.86,
+   "venue": "Steam",
+   "net_sell": 34.73,
+   "status": "дешёвого лота на площадках нет"
   },
   {
    "skin": "M4A1-S | Hyper Beast (Field-Tested)",
-   "status": "нет цены продажи"
+   "sell_price": 118.0,
+   "venue": "Steam",
+   "net_sell": 100.3,
+   "status": "дешёвого лота на площадках нет"
   },
   {
    "skin": "Desert Eagle | Blaze (Factory New)",
-   "status": "нет цены продажи"
+   "sell_price": 638.95,
+   "venue": "Steam",
+   "net_sell": 543.11,
+   "status": "ok",
+   "buy": {
+    "name": "StatTrak™ Desert Eagle | Oxide Blaze (Оксидное пламя) — Прямо с завода",
+    "price": 3.02,
+    "seller": "Cupkey",
+    "url": "https://plati.market/itm/6505617"
+   },
+   "source": "plati.market",
+   "profit": 540.09,
+   "pct": 17883.8
   },
   {
    "skin": "Glock-18 | Fade (Factory New)",
-   "status": "нет цены продажи"
+   "sell_price": 1495.0,
+   "venue": "Steam",
+   "net_sell": 1270.75,
+   "status": "дешёвого лота на площадках нет"
   },
   {
    "skin": "USP-S | Kill Confirmed (Field-Tested)",
-   "status": "нет цены продажи"
+   "sell_price": 72.86,
+   "venue": "Steam",
+   "net_sell": 61.93,
+   "status": "дешёвого лота на площадках нет"
   }
  ]
 }
